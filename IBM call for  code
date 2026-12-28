@@ -1,0 +1,84 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMKi21HLOiWAzecyfVQN97r",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/ragavanjayaraj35-max/NVIDIA-AI-Technology-Programs/blob/main/IBM%20call%20for%20%20code\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "3oemgIY2WPwQ",
+        "outputId": "9aff99d1-5612-4d48-ebae-7455cc562ed0"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "     IBM CALL FOR CODE - WEEK 1\n",
+            "===================================\n",
+            "Enter your name: ragavan j\n",
+            "Enter your college name: BIT\n",
+            "\n",
+            "STUDENT INFORMATION\n",
+            "-------------------\n",
+            "Name: ragavan j\n",
+            "College: BIT\n",
+            "\n",
+            "IBM WEEK 1 BASELINE PROGRAM\n",
+            "---------------------------\n",
+            "Python environment is working!\n",
+            "Baseline programming assessment: 4/5\n",
+            "First IBM program completed successfully!\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"     IBM CALL FOR CODE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "name = input(\"Enter your name: \")\n",
+        "college = input(\"Enter your college name: \")\n",
+        "\n",
+        "print(\"\\nSTUDENT INFORMATION\")\n",
+        "print(\"-------------------\")\n",
+        "print(\"Name:\", name)\n",
+        "print(\"College:\", college)\n",
+        "\n",
+        "print(\"\\nIBM WEEK 1 BASELINE PROGRAM\")\n",
+        "print(\"---------------------------\")\n",
+        "print(\"Python environment is working!\")\n",
+        "print(\"Baseline programming assessment: 4/5\")\n",
+        "print(\"First IBM program completed successfully!\")"
+      ]
+    }
+  ]
+}
