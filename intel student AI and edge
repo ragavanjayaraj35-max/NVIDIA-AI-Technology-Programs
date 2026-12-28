@@ -1,0 +1,90 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyP1+mM7M1hjRdMle9ZWuxoy",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/ragavanjayaraj35-max/NVIDIA-AI-Technology-Programs/blob/main/intel%20student%20AI%20and%20edge\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "QhLB4WNhX5oj",
+        "outputId": "4753bd2c-0930-4303-b008-6083bf15845b"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "===================================\n",
+            "     INTEL STUDENT EDGE - WEEK 1\n",
+            "===================================\n",
+            "Student Name: Kishan V\n",
+            "College: Bannari Amman Institute of Technology\n",
+            "\n",
+            "DAY 2 - TOOL AND SAFETY LOG\n",
+            "---------------------------\n",
+            "Programming Tool: Python\n",
+            "Code Management Tool: Git\n",
+            "Code Hosting Platform: GitHub\n",
+            "Notebook Platform: Google Colab\n",
+            "\n",
+            "Lab Safety:\n",
+            "1. Use trusted software sources.\n",
+            "2. Keep passwords private.\n",
+            "3. Save work regularly.\n",
+            "\n",
+            "Day 2 activity completed!\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"===================================\")\n",
+        "print(\"     INTEL STUDENT EDGE - WEEK 1\")\n",
+        "print(\"===================================\")\n",
+        "\n",
+        "print(\"Student Name: Kishan V\")\n",
+        "print(\"College: Bannari Amman Institute of Technology\")\n",
+        "\n",
+        "print(\"\\nDAY 2 - TOOL AND SAFETY LOG\")\n",
+        "print(\"---------------------------\")\n",
+        "print(\"Programming Tool: Python\")\n",
+        "print(\"Code Management Tool: Git\")\n",
+        "print(\"Code Hosting Platform: GitHub\")\n",
+        "print(\"Notebook Platform: Google Colab\")\n",
+        "\n",
+        "print(\"\\nLab Safety:\")\n",
+        "print(\"1. Use trusted software sources.\")\n",
+        "print(\"2. Keep passwords private.\")\n",
+        "print(\"3. Save work regularly.\")\n",
+        "\n",
+        "print(\"\\nDay 2 activity completed!\")"
+      ]
+    }
+  ]
+}
